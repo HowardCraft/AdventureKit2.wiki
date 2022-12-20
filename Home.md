@@ -7,7 +7,7 @@
 
 ## Scenario Info
 
-## [Inventory](https://github.com/inventrdotio/AdventureKit2/wiki/Inventory)
+## [Device List](https://github.com/inventrdotio/AdventureKit2/wiki/Devices/Device_List)
 
 ## Setup/Installation
 
